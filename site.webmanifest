@@ -1,0 +1,31 @@
+{
+  "name": "Abdelrahman Youssef",
+  "short_name": "A. Youssef",
+  "description": "Game developer from Mansoura, Egypt. Games that run in the browser.",
+  "start_url": "/abdelrahman-youssef/",
+  "scope": "/abdelrahman-youssef/",
+  "display": "standalone",
+  "lang": "en",
+  "background_color": "#06080E",
+  "theme_color": "#06080E",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
